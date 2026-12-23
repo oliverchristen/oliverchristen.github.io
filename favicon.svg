@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+  <!-- An O for Oliver, made of one arc per project: Albumize, Lesenest, ArtGrader. -->
+  <rect width="96" height="96" rx="21" fill="#1b1a26"/>
+  <g fill="none" stroke-width="15" transform="rotate(-84 48 48)">
+    <circle cx="48" cy="48" r="26" pathLength="360" stroke="#b3a5f6" stroke-dasharray="108 252"/>
+    <circle cx="48" cy="48" r="26" pathLength="360" stroke="#f2a541" stroke-dasharray="108 252" stroke-dashoffset="-120"/>
+    <circle cx="48" cy="48" r="26" pathLength="360" stroke="#2fb796" stroke-dasharray="108 252" stroke-dashoffset="-240"/>
+  </g>
+</svg>

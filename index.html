@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oliver Christen – Albumize, Lesenest und ArtGrader</title>
+<meta name="description" content="Projekte von Oliver Christen: Albumize wählt die besten Fotos fürs Album, Lesenest ist eine gemütliche Bibliothek, ArtGrader hilft beim Beurteilen im Bildnerischen Gestalten.">
+<link rel="canonical" href="https://oliverchristen.github.io/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="color-scheme" content="light dark">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://oliverchristen.github.io/">
+<meta property="og:title" content="Oliver Christen">
+<meta property="og:description" content="Meine Projekte: Albumize, Lesenest und ArtGrader.">
+<meta property="og:image" content="https://oliverchristen.github.io/icon-192.png">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: light-dark(#f7f6f3, #15141d);
+    --card: light-dark(#ffffff, #201f2b);
+    --ink: light-dark(#1b1a26, #f3f1fa);
+    --soft: light-dark(#5a5866, #b4b1c2);
+    --line: light-dark(#e3e0d9, #343244);
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 1.0625rem/1.5 system-ui, sans-serif; }
+  main { max-width: 42rem; margin: 0 auto; padding: clamp(2.5rem, 10vh, 6rem) 1.25rem 3rem; }
+  h1 { margin: 1.25rem 0 2rem; font-size: clamp(2rem, 7vw, 2.75rem); line-height: 1.1; letter-spacing: -.02em; }
+  h2, p { margin: 0; }
+  h2 { font-size: 1.25rem; line-height: 1.3; }
+  p { color: var(--soft); }
+  img { display: block; }
+  .plate { padding: 6px; border-radius: 12px; background: #f3e6d0; }
+  ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .75rem; }
+  li a {
+    display: grid; grid-template-columns: 56px 1fr; gap: 1.125rem; align-items: center;
+    padding: 1.125rem; border: 1px solid var(--line); border-radius: 16px;
+    background: var(--card); color: inherit; text-decoration: none;
+  }
+  li a:hover { border-color: var(--soft); }
+  li a:hover h2 { text-decoration: underline; text-underline-offset: .2em; }
+  a:focus-visible { outline: 3px solid #7a67dc; outline-offset: 3px; }
+  footer { margin-top: 2rem; }
+  footer a { display: inline-block; padding: .5rem 0; color: var(--soft); }
+</style>
+</head>
+<body>
+<main>
+  <img src="/favicon.svg" alt="" width="64" height="64">
+  <h1>Oliver Christen</h1>
+  <ul>
+    <li><a href="https://albumize.pages.dev/">
+      <img src="/icons/albumize.svg" alt="" width="56" height="56">
+      <div><h2>Albumize</h2><p>Wählt aus Hunderten Fotos die besten fürs Fotoalbum.</p></div>
+    </a></li>
+    <li><a href="https://lesenest.pages.dev/">
+      <img class="plate" src="/icons/lesenest.svg" alt="" width="56" height="56">
+      <div><h2>Lesenest</h2><p>Deine gemütliche Bibliothek: Bücher finden, sammeln und lesen.</p></div>
+    </a></li>
+    <li><a href="/ArtGrader/">
+      <img src="/icons/artgrader.svg" alt="" width="56" height="56">
+      <div><h2>ArtGrader</h2><p>Eine zweite Meinung für die Beurteilung im Bildnerischen Gestalten.</p></div>
+    </a></li>
+  </ul>
+  <footer><a href="https://github.com/oliverchristen">GitHub</a></footer>
+</main>
+</body>
+</html>
